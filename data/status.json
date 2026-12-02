@@ -1,1 +1,1 @@
-{"updated_utc": "2026-12-01T02:45:12+00:00", "last_date": "2026-11-30", "rows": 12204, "failed": [], "extras": {"fng": "ok", "global": "ok", "stablecoins": "ok", "treasury": "ok", "fx": "ok", "deriv_BTC": "ok", "deriv_ETH": "ok", "deriv_SOL": "ok"}}
+{"updated_utc": "2026-12-02T02:58:29+00:00", "last_date": "2026-12-01", "rows": 12216, "failed": [], "extras": {"fng": "ok", "global": "ok", "stablecoins": "ok", "treasury": "hiba: HTTP Error 404: Not Found", "fx": "ok", "deriv_BTC": "ok", "deriv_ETH": "ok", "deriv_SOL": "ok"}}
